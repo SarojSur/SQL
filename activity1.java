@@ -1,22 +1,29 @@
-interface MyInterface
-{
-    public void method1();
-    public void method2();
+import java.util.ArrayList;
+
+class Main {
+    public static void main(String[] args) {
+        ArrayList<String> animals= new ArrayList<>();
+        animals.add("Lion");
+        animals.add("Tiger");
+        animals.add("Cheetah");
+        System.out.println("=============Printing currenT Array=============");
+        System.out.println("animals");
+        animals.clear();
+        System.out.println("=============Printing Cleared Array=============");
+        System.out.println("Empty ArrayList: " + animals);
+        if (animals.isEmpty()) {
+            System.out.println("The ArrayList is empty.");
+        } else {
+            System.out.println("The ArrayList is not empty.");
+        }
+
+    animals.add("Lion");
+    animals.add("Tiger");
+    animals.add("Cheetah");
+    System.out.println("The size of Array: " + animals.size());
+    System.out.println("Adding more elements" +animals.add("Dog"));
+    System.out.println("animals");
+    animals.remove(2);
+    System.out.println(animals);
 }
-class Main implements MyInterface
-{
-    public void method1()
-    {
-        System.out.println("implementation of method1");
-    }
-    public void method2()
-    {
-        System.out.println("implementation of method2");
-    }
-    public static void main(String args[])
-    {
-        MyInterface obj = new Main();
-        obj.method1();
-        obj.method2();
-    }
 }
